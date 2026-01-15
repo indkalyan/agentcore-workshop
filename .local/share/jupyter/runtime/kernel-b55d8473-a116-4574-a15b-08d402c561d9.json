@@ -1,0 +1,13 @@
+{
+  "shell_port": 57447,
+  "iopub_port": 35635,
+  "stdin_port": 41229,
+  "control_port": 36019,
+  "hb_port": 32927,
+  "ip": "127.0.0.1",
+  "key": "c8156a62-09d7cd3c4ab46aee91517531",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/sagemaker-user/amazon-bedrock-agentcore-workshop/02-AgentCore-gateway/01-transform-lambda-into-mcp-tools/02-gateway-target-lambda-iam.ipynb"
+}
